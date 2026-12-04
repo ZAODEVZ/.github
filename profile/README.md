@@ -2,7 +2,11 @@
 
 **An incubator for music and culture projects that runs on social capital, not money first.**
 
-People earn standing in the ZAO by showing up and doing the work. That standing decides who leads, which projects get backed, and who wears which role. Projects start as a spark, grow on real support, and launch a token only if it ever makes sense.
+## ZAO DEVZ
+
+**ZAO DEVZ is the project building the ZAO protocol.** Everything the ZAO builds together goes through ZAO DEVZ: the repos live in this org, the work is tracked here, and what ships is credited on the [ZAO DEVZ Hearth](https://trysparkz.com/c/zao-devz) on Sparkz. One place to build together, one place to pick up work.
+
+People earn standing in the ZAO by showing up and doing the work. That standing decides who leads, which projects get backed, and who wears which role. Projects start as a Hearth, grow on real support, and launch a token only if it ever makes sense.
 
 ## How it works
 
