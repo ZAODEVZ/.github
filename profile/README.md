@@ -2,9 +2,9 @@
 
 **An incubator for music and culture projects that runs on social capital, not money first.**
 
-## ZAO DEVZ
+## ZAO CreatorZ
 
-**ZAO DEVZ is the project building the ZAO protocol.** Everything the ZAO builds together goes through ZAO DEVZ: the repos live in this org, the work is tracked here, and what ships is credited on the [ZAO DEVZ Hearth](https://trysparkz.com/c/zao-devz) on Sparkz. One place to build together, one place to pick up work.
+**ZAO CreatorZ is the team building the ZAO protocol, and it's open to anyone who makes things.** Developers are creators too, so artists, builders, writers and organizers all work under one name. Many of the projects we host are listed below, and work we ship is credited on [our Hearth on Sparkz](https://trysparkz.com/c/zao-devz). To start, pick an open issue on any repo here or come to a Monday Fractal.
 
 People earn standing in the ZAO by showing up and doing the work. That standing decides who leads, which projects get backed, and who wears which role. Projects start as a Hearth, grow on real support, and launch a token only if it ever makes sense.
 
